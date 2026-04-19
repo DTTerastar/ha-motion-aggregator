@@ -2,7 +2,7 @@
 
 A [PyScript](https://github.com/custom-components/pyscript) app for Home Assistant that aggregates multiple sensors — motion, contact, switches, media players — into a single `binary_sensor.*` occupancy output.
 
-Inspired by Hubitat's [Rooms Manager](https://github.com/bangali/rooms-manager) concept: a room is "occupied" if any *primary* sensor is active, or if time hasn't yet expired from a *secondary* trigger (a door opening, the TV turning on, a pressure mat going off, etc.).
+Inspired by Hubitat's room-manager style apps: a room is "occupied" if any *primary* sensor is active, or if time hasn't yet expired from a *secondary* trigger (a door opening, the TV turning on, a pressure mat going off, etc.).
 
 ## Why
 
